@@ -1,0 +1,1 @@
+import{t as e}from"./ugurlar-D1uJR_nv.js";export{e as default};

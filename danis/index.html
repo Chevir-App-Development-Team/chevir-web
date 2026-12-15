@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="az" data-page="tercume">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Flaş qarşısı: CSS-dən/modul skriptindən ƏVVƏL, data-theme-i localStorage-dən
+         sinxron təyin edir ki, ilk boyada yanlış tema görünməsin (bax tercume/index.html). -->
+    <script>
+      (function () {
+        var theme = 'dark';
+        try {
+          var saved = localStorage.getItem('chevir-tercume-theme');
+          if (saved === 'light' || saved === 'dark') theme = saved;
+        } catch (e) {}
+        document.documentElement.setAttribute('data-theme', theme);
+        document.documentElement.style.colorScheme = theme;
+      })();
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark" />
+    <meta
+      name="description"
+      content="Chevir - Azərbaycan işarə dilində danışın, kamera mətnə çevirsin. Video cihazdan çıxmır."
+    />
+    <title>İşarə dilində danış - Chevir</title>
+    <script type="module" crossorigin src="/assets/danis-C25lsnGM.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/common-BQncPxpU.js">
+    <link rel="modulepreload" crossorigin href="/assets/home-BeC2tbyG.js">
+    <link rel="modulepreload" crossorigin href="/assets/haqqimizda-Y0DeY9hj.js">
+    <link rel="modulepreload" crossorigin href="/assets/komanda-Dcwc9yOc.js">
+    <link rel="modulepreload" crossorigin href="/assets/ugurlar-D1uJR_nv.js">
+    <link rel="modulepreload" crossorigin href="/assets/merheleler-DGZqE2Me.js">
+    <link rel="modulepreload" crossorigin href="/assets/icma-DXOtaehQ.js">
+    <link rel="modulepreload" crossorigin href="/assets/common-DUl9Lrr6.js">
+    <link rel="modulepreload" crossorigin href="/assets/home-BUiDpiqK.js">
+    <link rel="modulepreload" crossorigin href="/assets/haqqimizda-CG9_9O5r.js">
+    <link rel="modulepreload" crossorigin href="/assets/komanda-uHubsCnp.js">
+    <link rel="modulepreload" crossorigin href="/assets/ugurlar-slpYW3RU.js">
+    <link rel="modulepreload" crossorigin href="/assets/merheleler-BiGqbNkk.js">
+    <link rel="modulepreload" crossorigin href="/assets/icma-DWgY2Gbv.js">
+    <link rel="modulepreload" crossorigin href="/assets/common-B34cVzD9.js">
+    <link rel="modulepreload" crossorigin href="/assets/home-DWeAw14D.js">
+    <link rel="modulepreload" crossorigin href="/assets/haqqimizda-CFpDGwS8.js">
+    <link rel="modulepreload" crossorigin href="/assets/komanda-DugC4oGY.js">
+    <link rel="modulepreload" crossorigin href="/assets/ugurlar-B756ZK5u.js">
+    <link rel="modulepreload" crossorigin href="/assets/merheleler-BtDHIyq9.js">
+    <link rel="modulepreload" crossorigin href="/assets/icma-Dl7_aWBX.js">
+    <link rel="modulepreload" crossorigin href="/assets/preload-helper-Czpn1I53.js">
+    <link rel="modulepreload" crossorigin href="/assets/navbar-LTHNsdbv.js">
+    <link rel="modulepreload" crossorigin href="/assets/stuckShadow-C901C9W4.js">
+    <link rel="modulepreload" crossorigin href="/assets/signname-CrEEveuS.js">
+    <link rel="modulepreload" crossorigin href="/assets/paths-BMqDY8KJ.js">
+    <link rel="modulepreload" crossorigin href="/assets/hands-BCTOrMn2.js">
+    <link rel="modulepreload" crossorigin href="/assets/navbarHeight-Day8USQ3.js">
+    <link rel="modulepreload" crossorigin href="/assets/words-DDf5UsZG.js">
+    <link rel="modulepreload" crossorigin href="/assets/features-BffDDDJA.js">
+    <link rel="modulepreload" crossorigin href="/assets/recognizer-G6N7Y5i8.js">
+    <link rel="modulepreload" crossorigin href="/assets/letters-CUwuLbAt.js">
+    <link rel="modulepreload" crossorigin href="/assets/landmarks-YUQ8yEuq.js">
+    <link rel="modulepreload" crossorigin href="/assets/s2s-DlKCGumC.js">
+    <link rel="modulepreload" crossorigin href="/assets/correct-DcUEkj0f.js">
+    <link rel="stylesheet" crossorigin href="/assets/navbar-DqtEY52A.css">
+    <link rel="stylesheet" crossorigin href="/assets/stuckShadow-B9t19c6w.css">
+    <link rel="stylesheet" crossorigin href="/assets/navbarHeight-B2ez_ucw.css">
+    <link rel="stylesheet" crossorigin href="/assets/correct-BtMtsoj3.css">
+    <link rel="stylesheet" crossorigin href="/assets/danis-DYGZd7zw.css">
+  </head>
+  <body class="tercume tool danis">
+    <div id="site-nav"></div>
+
+    <main class="danis-main">
+      <section class="danis-stage">
+        <div class="viewport danis-view">
+          <video id="cam" playsinline muted></video>
+          <canvas id="overlay"></canvas>
+          <div class="danis-status" id="status"><span class="dot"></span><span id="status-text">Yüklənir…</span></div>
+          <div class="danis-hint" id="hint" hidden></div>
+          <div class="danis-debug" id="debug" hidden></div>
+          <div class="danis-caption" id="caption" aria-live="polite">
+            <p class="danis-text" id="live-text"><span class="muted">İşarə ilə danışın - mətn burada görünəcək</span></p>
+            <p class="danis-signs" id="live-signs"></p>
+            <div class="danis-closing" id="closing" aria-hidden="true"></div>
+          </div>
+          <button class="btn btn-primary danis-start" id="btn-start" hidden>Kameranı aç</button>
+        </div>
+        <div class="row danis-controls">
+          <button class="btn" id="btn-stop" disabled>Dayandır</button>
+          <button class="btn btn-ghost" id="btn-clear">Təmizlə</button>
+          <button class="btn btn-ghost" id="btn-copy" disabled>Mətni köçür</button>
+          <label class="danis-toggle"><input type="checkbox" id="show-signs" checked /> İşarələri göstər</label>
+        </div>
+      </section>
+
+      <aside class="danis-side">
+        <div class="card">
+          <div class="card-head"><h2>Söhbət</h2><span class="badge" id="count">0</span></div>
+          <ol class="danis-history" id="history"><li class="muted">Hələ cümlə yoxdur</li></ol>
+          <div id="corrections" hidden></div>
+        </div>
+        <div class="card">
+          <p class="hint">Kameraya baxın, belinizdən yuxarı və hər iki əliniz kadrda olsun. Sadəcə danışın: söz göstərilən
+            kimi boz yazılır, təsdiqlənəndə ağ olur. Sözlər arasında əlləri endirmək lazım deyil. Cümlə bitəndə bir az
+            gözləyin: altyazının altındakı xətt dolur və təxminən üç saniyəyə cümlə söhbətə keçir.</p>
+          <p class="hint">Model ~800 söz tanıyır; tanımadığı sözü buraxa bilər. Video və
+            nöqtələr yalnız bu cihazda emal olunur, heç yerə göndərilmir.</p>
+          <p class="hint">Cümlə səhvdirsə, altındakı başqa varianta toxunun və ya "Düzəlt" ilə özünüz yazın. Düzəlişlər
+            yalnız bu cihazda saxlanılır; faylı yalnız siz "Yüklə" düyməsini basanda yaranır.</p>
+          <p class="hint"><a href="../tercume/" class="danis-tercume-link">Tərcümə sistemi</a>: hərflər, ayrı sözlər, mətn → avatar.</p>
+        </div>
+      </aside>
+    </main>
+
+  </body>
+</html>

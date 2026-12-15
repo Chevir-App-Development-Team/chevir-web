@@ -1,0 +1,1 @@
+import{t as e}from"./haqqimizda-CG9_9O5r.js";export{e as default};

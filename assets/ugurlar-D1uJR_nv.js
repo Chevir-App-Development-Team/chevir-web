@@ -1,0 +1,1 @@
+var e={"meta.title":`Uğurlar - Chevir`,"meta.description":`Chevir-in qatıldığı yarışmalar və sərgilər.`,"meta.ogImage":`https://chevirapp.com/og-image-az-v2.png`,"meta.ogImageAlt":`Chevir loqosu və "Jest dilini eşidilən edirik" sloqanı`,"head.title.line1":`Yolumuzda`,"head.title.line2":`ilk uğurlar.`,"head.lead":`Chevir-in qatıldığı yarışmalar və sərgilər.`};export{e as t};

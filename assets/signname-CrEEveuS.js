@@ -1,0 +1,1 @@
+var e={};function t(t){t&&typeof t==`object`&&(e=t)}var n=t=>e[t]??t;export{n,t};

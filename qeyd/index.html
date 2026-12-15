@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="az" data-page="tercume">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Flaş qarşısı: CSS-dən/modul skriptindən ƏVVƏL, data-theme-i localStorage-dən
+         sinxron təyin edir ki, ilk boyada yanlış tema görünməsin (bax tercume/index.html). -->
+    <script>
+      (function () {
+        var theme = 'dark';
+        try {
+          var saved = localStorage.getItem('chevir-tercume-theme');
+          if (saved === 'light' || saved === 'dark') theme = saved;
+        } catch (e) {}
+        document.documentElement.setAttribute('data-theme', theme);
+        document.documentElement.style.colorScheme = theme;
+      })();
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="robots" content="noindex" />
+    <meta
+      name="description"
+      content="Çatışmayan işarələr və test cümlələri. Video və nöqtələr yalnız bu cihazda saxlanır."
+    />
+    <title>İşarələrin yazılışı - Chevir</title>
+    <script type="module" crossorigin src="/assets/qeyd-GGI-My3u.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/common-BQncPxpU.js">
+    <link rel="modulepreload" crossorigin href="/assets/home-BeC2tbyG.js">
+    <link rel="modulepreload" crossorigin href="/assets/haqqimizda-Y0DeY9hj.js">
+    <link rel="modulepreload" crossorigin href="/assets/komanda-Dcwc9yOc.js">
+    <link rel="modulepreload" crossorigin href="/assets/ugurlar-D1uJR_nv.js">
+    <link rel="modulepreload" crossorigin href="/assets/merheleler-DGZqE2Me.js">
+    <link rel="modulepreload" crossorigin href="/assets/icma-DXOtaehQ.js">
+    <link rel="modulepreload" crossorigin href="/assets/common-DUl9Lrr6.js">
+    <link rel="modulepreload" crossorigin href="/assets/home-BUiDpiqK.js">
+    <link rel="modulepreload" crossorigin href="/assets/haqqimizda-CG9_9O5r.js">
+    <link rel="modulepreload" crossorigin href="/assets/komanda-uHubsCnp.js">
+    <link rel="modulepreload" crossorigin href="/assets/ugurlar-slpYW3RU.js">
+    <link rel="modulepreload" crossorigin href="/assets/merheleler-BiGqbNkk.js">
+    <link rel="modulepreload" crossorigin href="/assets/icma-DWgY2Gbv.js">
+    <link rel="modulepreload" crossorigin href="/assets/common-B34cVzD9.js">
+    <link rel="modulepreload" crossorigin href="/assets/home-DWeAw14D.js">
+    <link rel="modulepreload" crossorigin href="/assets/haqqimizda-CFpDGwS8.js">
+    <link rel="modulepreload" crossorigin href="/assets/komanda-DugC4oGY.js">
+    <link rel="modulepreload" crossorigin href="/assets/ugurlar-B756ZK5u.js">
+    <link rel="modulepreload" crossorigin href="/assets/merheleler-BtDHIyq9.js">
+    <link rel="modulepreload" crossorigin href="/assets/icma-Dl7_aWBX.js">
+    <link rel="modulepreload" crossorigin href="/assets/preload-helper-Czpn1I53.js">
+    <link rel="modulepreload" crossorigin href="/assets/navbar-LTHNsdbv.js">
+    <link rel="modulepreload" crossorigin href="/assets/stuckShadow-C901C9W4.js">
+    <link rel="modulepreload" crossorigin href="/assets/paths-BMqDY8KJ.js">
+    <link rel="modulepreload" crossorigin href="/assets/features-BffDDDJA.js">
+    <link rel="modulepreload" crossorigin href="/assets/landmarks-YUQ8yEuq.js">
+    <link rel="modulepreload" crossorigin href="/assets/navbarHeight-Day8USQ3.js">
+    <link rel="modulepreload" crossorigin href="/assets/tool-xkL-204-.js">
+    <link rel="modulepreload" crossorigin href="/assets/startModalUi-BUfgIQTV.js">
+    <link rel="modulepreload" crossorigin href="/assets/qeyd-DLbFPAFB.js">
+    <link rel="stylesheet" crossorigin href="/assets/navbar-DqtEY52A.css">
+    <link rel="stylesheet" crossorigin href="/assets/stuckShadow-B9t19c6w.css">
+    <link rel="stylesheet" crossorigin href="/assets/navbarHeight-B2ez_ucw.css">
+  </head>
+  <body class="tercume tool">
+    <div id="site-nav"></div>
+
+    <header class="tool-head">
+      <div>
+        <h1>İşarələrin yazılışı</h1>
+        <p class="muted">Çatışmayan işarələr və test cümlələri. Video və nöqtələr yalnız bu cihazda saxlanır.</p>
+      </div>
+      <span class="badge" id="who" hidden>-</span>
+    </header>
+
+    <!-- razılıq (modal) - içəriyi src/qeyd/main.js JS-dən (src/lib/startModalUi.js, i18n
+         az/qeyd.json) doldurur ki, mətn başqa səhifədən açılan eyni pop-up-la təkrarlanmasın. -->
+    <div class="tool-modal" id="consent"></div>
+
+    <main class="tool-main" id="rec" hidden>
+      <section class="tool-stage">
+        <div class="viewport" id="stage">
+          <video id="cam" playsinline muted></video>
+          <canvas id="overlay"></canvas>
+          <div class="viewport-label">Kamera <span class="muted" id="cam-state">· başlanmayıb</span></div>
+          <div class="rec-badge" id="rec-badge" hidden>● YAZILIR <span id="rec-time">0.0</span> s</div>
+          <div class="countdown" id="countdown" hidden>3</div>
+        </div>
+        <div class="row tool-play">
+          <button class="btn" id="btn-cam">Kameranı başlat</button>
+          <span class="muted" id="frame-hint">Bütün bədən başdan belə qədər, iki əl kadrda görünsün.</span>
+        </div>
+      </section>
+
+      <section class="tool-side">
+        <div class="card">
+          <div class="card-head"><h2 id="prompt-group">-</h2><span class="badge" id="prompt-pos" hidden>-</span></div>
+          <p class="prompt-text" id="prompt-text">-</p>
+          <p class="hint" id="prompt-note"></p>
+          <p class="hint" id="prompt-how"></p>
+          <div class="row">
+            <button class="btn btn-primary" id="btn-rec" disabled>Yaz (boşluq)</button>
+          </div>
+          <p class="take-info" id="take-info"></p>
+          <div class="row">
+            <button class="btn btn-ghost" id="btn-del" disabled>Son yazını sil</button>
+          </div>
+          <div class="row tool-nav">
+            <button class="btn btn-ghost" id="btn-prev">Əvvəlki</button>
+            <button class="btn btn-ghost" id="btn-next">Növbəti</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-head"><h2>Tapşırıqlar</h2><span class="badge" id="done-count" hidden>-</span></div>
+          <label class="field inline"><span>Bölmə</span><select id="group"></select></label>
+          <div class="tool-items" id="items"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-head"><h2>Bu cihazdakı yazılar</h2><span class="badge" id="store-info" hidden>-</span></div>
+          <div class="row">
+            <button class="btn btn-primary" id="btn-export-new">Yeniləri endir (ZIP)</button>
+            <button class="btn" id="btn-export-all">Hamısını endir</button>
+          </div>
+          <div class="row"><button class="btn btn-ghost" id="btn-clear">Endirilmişləri cihazdan sil</button></div>
+          <p class="hint">ZIP-də hər yazılışın videosu (.webm/.mp4) və nöqtələri (.json), bir də razılıq qeydi var.
+            Faylı komandaya verin; sonra cihazdan silə bilərsiniz.</p>
+        </div>
+      </section>
+    </main>
+
+  </body>
+</html>

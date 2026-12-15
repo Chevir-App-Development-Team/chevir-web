@@ -1,0 +1,1 @@
+import{a as e,i as t,n,o as r,r as i,s as a,t as o}from"./correct-DcUEkj0f.js";export{o as clearCorrections,n as exportCorrections,i as loadCorrections,t as mountCorrectionsBar,e as renderSentence,r as saveCorrection,a as sentenceEntry};
