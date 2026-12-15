@@ -1,0 +1,1 @@
+export{t as default}from"./haqqimizda-Y0DeY9hj.js";

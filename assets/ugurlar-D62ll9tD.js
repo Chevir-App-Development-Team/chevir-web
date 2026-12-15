@@ -1,1 +1,0 @@
-import{t as e}from"./ugurlar-slpYW3RU.js";export{e as default};

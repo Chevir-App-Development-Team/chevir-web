@@ -1,0 +1,1 @@
+export{t as default}from"./ugurlar-B756ZK5u.js";

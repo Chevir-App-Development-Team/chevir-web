@@ -1,1 +1,0 @@
-import{t as e}from"./s2s-DlKCGumC.js";export{e as SignToSentence};

@@ -1,0 +1,1 @@
+export{t as default}from"./komanda-DugC4oGY.js";
