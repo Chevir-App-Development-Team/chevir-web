@@ -1,9 +1,9 @@
 const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/hand3d-BCsN7eS1.js","assets/three.module-DMjJa7s4.js","assets/handPoses-C2ZA8Unx.js"])))=>i.map(i=>d[i]);
-import{a as e,d as t,f as n,h as r,i,l as a,m as o,n as s,p as c,u as l}from"./navbar-BoyNEPj4.js";import{c as u,d,f,n as p,s as m,u as h}from"./contentSections-Dtu76bzw.js";/* empty css                  */import{a as g,o as _,s as v}from"./handPoses-C2ZA8Unx.js";import{t as y}from"./preload-helper-DdBB-4Xk.js";var b=`
+import{a as e,c as t,d as n,f as r,i,l as a,m as o,n as s,p as c,u as l}from"./navbar-C2Es63dk.js";import{c as u,d,f,n as p,s as m,u as h}from"./contentSections-k8t0zcU9.js";/* empty css                  */import{a as g,o as _,s as v}from"./handPoses-C2ZA8Unx.js";import{t as y}from"./preload-helper-DdBB-4Xk.js";var b=`
 <div id="splash" role="status" aria-live="polite">
-  <span class="visually-hidden">${r(`home.splash.loading`)}</span>
+  <span class="visually-hidden">${o(`home.splash.loading`)}</span>
 </div>
-`,x={ARCS_START:.3,ARCS_DURATION:.7,DOTS_DURATION:.45,BLINK_DOWN_DURATION:.18,BLINK_UP_DURATION:.25,BLINK_HOLD:.07,FLIGHT_DURATION:.75,HERO_LEAD:.15,HERO_DURATION:.18,HERO_STAGGER:.02};x.DOTS_START=x.ARCS_START+x.ARCS_DURATION,x.BLINK_START=x.DOTS_START+x.DOTS_DURATION,x.BLINK_DOWN_END=x.BLINK_START+x.BLINK_DOWN_DURATION,x.BLINK_UP_END=x.BLINK_DOWN_END+x.BLINK_UP_DURATION,x.FLIGHT_START=x.BLINK_UP_END+x.BLINK_HOLD,x.FLIGHT_END=x.FLIGHT_START+x.FLIGHT_DURATION,x.HERO_START=x.FLIGHT_END-x.HERO_LEAD;var S=t.r,C=8;function w(){document.querySelector(`[data-navbar]`)?.classList.add(`is-revealed`)}function T(){document.querySelector(`.hero`)?.classList.add(`is-revealed`)}function E(e){e.style.transition=`none`,getComputedStyle(e).opacity,e.style.opacity=`1`,getComputedStyle(e).opacity,e.style.transition=``}function D(e){e.style.opacity=``}function O(e){let t=document.getElementById(`splash`);document.documentElement.classList.remove(`preloading`),e&&e.start(),t&&(t.hidden=!0)}function k(){return`
+`,x={ARCS_START:.3,ARCS_DURATION:.7,DOTS_DURATION:.45,BLINK_DOWN_DURATION:.18,BLINK_UP_DURATION:.25,BLINK_HOLD:.07,FLIGHT_DURATION:.75,HERO_LEAD:.15,HERO_DURATION:.18,HERO_STAGGER:.02};x.DOTS_START=x.ARCS_START+x.ARCS_DURATION,x.BLINK_START=x.DOTS_START+x.DOTS_DURATION,x.BLINK_DOWN_END=x.BLINK_START+x.BLINK_DOWN_DURATION,x.BLINK_UP_END=x.BLINK_DOWN_END+x.BLINK_UP_DURATION,x.FLIGHT_START=x.BLINK_UP_END+x.BLINK_HOLD,x.FLIGHT_END=x.FLIGHT_START+x.FLIGHT_DURATION,x.HERO_START=x.FLIGHT_END-x.HERO_LEAD;var S=l.r,C=8;function w(){document.querySelector(`[data-navbar]`)?.classList.add(`is-revealed`)}function T(){document.querySelector(`.hero`)?.classList.add(`is-revealed`)}function E(e){e.style.transition=`none`,getComputedStyle(e).opacity,e.style.opacity=`1`,getComputedStyle(e).opacity,e.style.transition=``}function D(e){e.style.opacity=``}function O(e){let t=document.getElementById(`splash`);document.documentElement.classList.remove(`preloading`),e&&e.start(),t&&(t.hidden=!0)}function k(){return`
   <defs>
     <linearGradient id="splash-grad-dot-left" x1="365.9" y1="594.3" x2="480.9" y2="594.3" gradientUnits="userSpaceOnUse">
       <stop class="splash-grad-stop" offset="0" stop-color="#0071ef"/>
@@ -22,85 +22,85 @@ import{a as e,d as t,f as n,h as r,i,l as a,m as o,n as s,p as c,u as l}from"./n
       <stop class="splash-grad-stop" offset="1" stop-color="#0021bf"/>
     </linearGradient>
   </defs>
-  <path data-logo-part="blob-a" fill="url(#splash-grad-a)" d="${a}"/>
-  <path data-logo-part="blob-b" fill="url(#splash-grad-b)" d="${l}"/>
-  <ellipse data-logo-part="dot-left" fill="url(#splash-grad-dot-left)" cx="${t.cx}" cy="${t.cy}" rx="${S}" ry="${S}"/>
+  <path data-logo-part="blob-a" fill="url(#splash-grad-a)" d="${t}"/>
+  <path data-logo-part="blob-b" fill="url(#splash-grad-b)" d="${a}"/>
+  <ellipse data-logo-part="dot-left" fill="url(#splash-grad-dot-left)" cx="${l.cx}" cy="${l.cy}" rx="${S}" ry="${S}"/>
   <ellipse data-logo-part="dot-right" fill="url(#splash-grad-dot-right)" cx="${n.cx}" cy="${n.cy}" rx="${S}" ry="${S}"/>
-  `}function A(e,t){let n=document.getElementById(`splash`),r=document.querySelector(`.hero__desc`),i=document.querySelector(`.hero__nsosyal-btn`),a=document.querySelector(`.hero__scroll`),o=document.querySelector(`[data-navbar]`),s=document.querySelector(`.navbar__logo-svg--dark`),l=document.querySelector(`.navbar__logo-svg--light`),u=s.getBoundingClientRect(),d=document.createElement(`div`);d.classList.add(`splash__logo`),d.innerHTML=`<svg class="splash__logo-svg" viewBox="${c}">${k()}</svg>`,document.body.appendChild(d);let f=d.querySelector(`.splash__logo-svg`),p=Array.from(f.querySelectorAll(`[data-logo-part^="blob-"]`)),m=Array.from(f.querySelectorAll(`[data-logo-part^="dot-"]`)),h=f.querySelector(`[data-logo-part="dot-right"]`),g=Array.from(f.querySelectorAll(`.splash-grad-stop`)),v=window.innerWidth,y=window.innerHeight,b=Math.min(v,y)*.28,A=v/2-b/2,j=y/2-b/2;_.set(d,{position:`fixed`,top:0,left:0,margin:0,width:b,height:b,x:A,y:j,scale:.92,transformOrigin:`50% 50%`});let M={x:A+b/2,y:j+b/2},N={x:u.left+u.width/2,y:u.top+u.height/2},P=Math.hypot(v,y),F=_.timeline({paused:!0,onComplete:()=>{O(e),t()}});F.to(p,{opacity:1,duration:x.ARCS_DURATION,ease:`power2.out`},x.ARCS_START),F.to(d,{scale:1,duration:x.ARCS_DURATION,ease:`power2.out`},x.ARCS_START),F.to(m,{opacity:1,duration:x.DOTS_DURATION,ease:`power2.out`},x.DOTS_START),F.to(h,{attr:{ry:C},duration:x.BLINK_DOWN_DURATION,ease:`power2.in`},x.BLINK_START),F.to(h,{attr:{ry:S},duration:x.BLINK_UP_DURATION,ease:`power2.out`},x.BLINK_DOWN_END),F.to(d,{x:u.left,y:u.top,width:u.width,height:u.height,duration:x.FLIGHT_DURATION,ease:`power3.inOut`,onUpdate:function(){let e=this.ratio,t=M.x+(N.x-M.x)*e,r=M.y+(N.y-M.y)*e,i=P*(1-e);n.style.clipPath=`circle(${i}px at ${t}px ${r}px)`}},x.FLIGHT_START);function I(){let e=o?.classList.contains(`is-light`)??!1,t=e?l:s;e||F.to(g,{attr:{"stop-color":`#ffffff`},duration:x.FLIGHT_DURATION,ease:`power2.inOut`},x.FLIGHT_START),F.call(()=>{E(t),w(),T(),D(t),requestAnimationFrame(()=>d.remove())},[],x.FLIGHT_END)}return F.to([r,i,a].filter(Boolean),{autoAlpha:1,y:0,duration:x.HERO_DURATION,stagger:x.HERO_STAGGER,ease:`power2.out`},x.HERO_START),requestAnimationFrame(()=>{requestAnimationFrame(()=>{I(),F.play()})}),F}function j(e,t){let n=document.getElementById(`splash`);n&&n.parentElement!==document.body&&document.body.appendChild(n);let r=window.__SPLASH_SHOW__!==!1;g||!r?(w(),T(),O(e)):(e.stop(),A(e,t))}var M=`/`,N=`.hero, .statement, .roadmap, .next`,P=`
+  `}function A(e,t){let n=document.getElementById(`splash`),i=document.querySelector(`.hero__desc`),a=document.querySelector(`.hero__nsosyal-btn`),o=document.querySelector(`.hero__scroll`),s=document.querySelector(`[data-navbar]`),c=document.querySelector(`.navbar__logo-svg--dark`),l=document.querySelector(`.navbar__logo-svg--light`),u=c.getBoundingClientRect(),d=document.createElement(`div`);d.classList.add(`splash__logo`),d.innerHTML=`<svg class="splash__logo-svg" viewBox="${r}">${k()}</svg>`,document.body.appendChild(d);let f=d.querySelector(`.splash__logo-svg`),p=Array.from(f.querySelectorAll(`[data-logo-part^="blob-"]`)),m=Array.from(f.querySelectorAll(`[data-logo-part^="dot-"]`)),h=f.querySelector(`[data-logo-part="dot-right"]`),g=Array.from(f.querySelectorAll(`.splash-grad-stop`)),v=window.innerWidth,y=window.innerHeight,b=Math.min(v,y)*.28,A=v/2-b/2,j=y/2-b/2;_.set(d,{position:`fixed`,top:0,left:0,margin:0,width:b,height:b,x:A,y:j,scale:.92,transformOrigin:`50% 50%`});let M={x:A+b/2,y:j+b/2},N={x:u.left+u.width/2,y:u.top+u.height/2},P=Math.hypot(v,y),F=_.timeline({paused:!0,onComplete:()=>{O(e),t()}});F.to(p,{opacity:1,duration:x.ARCS_DURATION,ease:`power2.out`},x.ARCS_START),F.to(d,{scale:1,duration:x.ARCS_DURATION,ease:`power2.out`},x.ARCS_START),F.to(m,{opacity:1,duration:x.DOTS_DURATION,ease:`power2.out`},x.DOTS_START),F.to(h,{attr:{ry:C},duration:x.BLINK_DOWN_DURATION,ease:`power2.in`},x.BLINK_START),F.to(h,{attr:{ry:S},duration:x.BLINK_UP_DURATION,ease:`power2.out`},x.BLINK_DOWN_END),F.to(d,{x:u.left,y:u.top,width:u.width,height:u.height,duration:x.FLIGHT_DURATION,ease:`power3.inOut`,onUpdate:function(){let e=this.ratio,t=M.x+(N.x-M.x)*e,r=M.y+(N.y-M.y)*e,i=P*(1-e);n.style.clipPath=`circle(${i}px at ${t}px ${r}px)`}},x.FLIGHT_START);function I(){let e=s?.classList.contains(`is-light`)??!1,t=e?l:c;e||F.to(g,{attr:{"stop-color":`#ffffff`},duration:x.FLIGHT_DURATION,ease:`power2.inOut`},x.FLIGHT_START),F.call(()=>{E(t),w(),T(),D(t),requestAnimationFrame(()=>d.remove())},[],x.FLIGHT_END)}return F.to([i,a,o].filter(Boolean),{autoAlpha:1,y:0,duration:x.HERO_DURATION,stagger:x.HERO_STAGGER,ease:`power2.out`},x.HERO_START),requestAnimationFrame(()=>{requestAnimationFrame(()=>{I(),F.play()})}),F}function j(e,t){let n=document.getElementById(`splash`);n&&n.parentElement!==document.body&&document.body.appendChild(n);let r=window.__SPLASH_SHOW__!==!1;g||!r?(w(),T(),O(e)):(e.stop(),A(e,t))}var M=`/`,N=`.hero, .statement, .roadmap, .next`,P=`
   <path d="M72.418 13.7919C72.418 8.92787 75.49 6.46387 80.354 6.46387V9.98387C77.794 9.98387 76.258 11.2319 76.258 13.7919V22.7519H72.418V13.7919Z" fill="currentColor"/>
   <path d="M66.6309 2.112C66.6309 0.959999 67.5589 0 68.7429 0C69.9269 0 70.8549 0.959999 70.8549 2.112C70.8549 3.328 69.9269 4.256 68.7429 4.256C67.5589 4.256 66.6309 3.328 66.6309 2.112ZM66.8229 22.752V6.752H70.6629V22.752H66.8229Z" fill="currentColor"/>
   <path d="M55.8488 22.752L49.8008 6.75195H53.9288L57.8328 17.6L61.7368 6.75195H65.8648L59.8168 22.752H55.8488Z" fill="currentColor"/>
   <path d="M38.0373 12.5118H46.0692C45.3972 10.9438 43.9573 10.0478 42.0373 10.0478C40.1493 10.0478 38.7093 10.9438 38.0373 12.5118ZM42.0373 19.5198C43.6372 19.5198 44.8853 18.9118 45.6533 17.7918H49.8452C48.7892 21.0238 45.9412 23.0398 42.0692 23.0398C37.1092 23.0398 33.7812 19.7118 33.7812 14.7518C33.7812 9.82383 37.1092 6.52783 42.0692 6.52783C47.0292 6.52783 50.3252 9.82383 50.3252 14.7518C50.3252 15.1998 50.2932 15.6158 50.2612 16.0318H37.7492C38.1652 18.2398 39.7653 19.5198 42.0373 19.5198Z" fill="currentColor"/>
   <path d="M21.4455 0.352051V7.87205C22.3735 7.00805 23.6855 6.46405 25.4775 6.46405C30.2455 6.46405 32.3255 10.4321 32.3255 13.2161V22.7521H28.4855V13.3121C28.4855 11.0401 26.8215 10.0161 24.9655 10.0161C23.1095 10.0161 21.4455 11.0401 21.4455 13.3121V22.7521H17.6055V0.352051H21.4455Z" fill="currentColor"/>
   <path d="M3.84 14.7838C3.84 17.7598 5.6 19.5198 8.256 19.5198C10.208 19.5198 11.648 18.5918 12.32 16.9598H16.32C15.456 20.6718 12.48 23.0398 8.288 23.0398C3.328 23.0398 0 19.7118 0 14.7518C0 9.82383 3.328 6.52783 8.288 6.52783C12.448 6.52783 15.456 8.86383 16.288 12.5118H12.288C11.616 10.9438 10.176 10.0478 8.256 10.0478C5.6 10.0478 3.84 11.8078 3.84 14.7838Z" fill="currentColor"/>
-`,F=i({page:`home`}),I=o(`hero-fallback`),L=`
-<section class="hero" id="top" aria-label="${r(`common.brand.name`)}">
+`,F=i({page:`home`}),I=c(`hero-fallback`),L=`
+<section class="hero" id="top" aria-label="${o(`common.brand.name`)}">
   <div class="hero__bg" aria-hidden="true"></div>
   <canvas class="hero__scene" data-hero-canvas aria-hidden="true"></canvas>
   <svg class="hero__wordmark" viewBox="0 0 81 24" aria-hidden="true">${P}</svg>
   <div class="hero__content">
     <p class="hero__tagline hero__desc">
-      <span class="hero__tagline-line hero__tagline-line--light">${r(`home.hero.title.line1`)}</span>
-      <span class="hero__tagline-line hero__tagline-line--bold">${r(`home.hero.title.line2`)}</span>
+      <span class="hero__tagline-line hero__tagline-line--light">${o(`home.hero.title.line1`)}</span>
+      <span class="hero__tagline-line hero__tagline-line--bold">${o(`home.hero.title.line2`)}</span>
     </p>
-    <a href="${M}nsosyal/" class="hero__nsosyal-btn">${r(`common.nav.nsosyal`)} <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
+    <a href="${M}nsosyal/" class="hero__nsosyal-btn">${o(`common.nav.nsosyal`)} <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
 
     <div class="hero__logo-slot" aria-hidden="true">
-      <svg class="brand-logo" viewBox="${c}">${I}</svg>
+      <svg class="brand-logo" viewBox="${r}">${I}</svg>
     </div>
 
     <div class="hero__mobile-actions">
-      <a class="hero__mobile-cta" href="${M}#pilot">${r(`common.nav.cta`)}</a>
-      <a class="hero__mobile-secondary" href="${M}tercume/">${r(`common.nav.tercume`)}</a>
+      <a class="hero__mobile-cta" href="${M}#pilot">${o(`common.nav.cta`)}</a>
+      <a class="hero__mobile-secondary" href="${M}tercume/">${o(`common.nav.tercume`)}</a>
     </div>
   </div>
 </section>
 `;function R(){try{let e=document.createElement(`canvas`);return!!(window.WebGLRenderingContext&&(e.getContext(`webgl`)||e.getContext(`experimental-webgl`)))}catch{return!1}}function z(e){document.querySelector(`.hero__logo-slot`)?.classList.toggle(`is-fallback`,e)}function B(){if(g){z(!0);return}let e=document.querySelector(`[data-hero-canvas]`),t=document.querySelector(`.hero__logo-slot`),n=document.querySelector(`.hero`);if(!e||!t||!n||!R()){z(!0);return}function r(){y(async()=>{let{initHand3D:e}=await import(`./hand3d-BCsN7eS1.js`);return{initHand3D:e}},__vite__mapDeps([0,1,2])).then(({initHand3D:t})=>{t(e),e.classList.add(`is-active`)}).catch(()=>{z(!0)})}if(document.documentElement.classList.contains(`preloading`)){let e=new MutationObserver(()=>{document.documentElement.classList.contains(`preloading`)||(r(),e.disconnect())});e.observe(document.documentElement,{attributes:!0,attributeFilter:[`class`]})}else r()}function V(){B()}function H(){let e=document.querySelector(`[data-navbar]`);if(!e)return;let t=()=>e.classList.toggle(`is-scrolled`,window.scrollY>40);window.addEventListener(`scroll`,t,{passive:!0}),t(),s(e,{lightSelector:N,heroSelector:`.hero`})}var U=`
-<section class="statement" id="statement" aria-label="${r(`home.statement.ariaLabel`)}">
+<section class="statement" id="statement" aria-label="${o(`home.statement.ariaLabel`)}">
   <div class="reveal statement__content">
     <p class="statement__line">
-      ${r(`home.statement.line1`)}
+      ${o(`home.statement.line1`)}
     </p>
     <p class="statement__line">
-      ${r(`home.statement.line2`)}
+      ${o(`home.statement.line2`)}
     </p>
     <p class="statement__line">
-      ${r(`home.statement.line3`)}
+      ${o(`home.statement.line3`)}
     </p>
   </div>
 </section>
-`,W=`/`,G=1600,K=1e3,q=1,J=30,Y=120,X=[{key:`how`,href:e(`haqqimizda`),img:`${W}img/home/card-how.jpg`},{key:`try`,href:e(`tercume`),img:`${W}img/home/card-try.jpg`},{key:`wins`,href:e(`ugurlar`),img:`${W}img/home/card-wins.jpg`}];function Z(e,t){let n=t===q,i=`next-panel-${e.key}`,a=`next-trigger-${e.key}`;return`
+`,W=`/`,G=1600,K=1e3,q=1,J=30,Y=120,X=[{key:`how`,href:e(`haqqimizda`),img:`${W}img/home/card-how.jpg`},{key:`try`,href:e(`tercume`),img:`${W}img/home/card-try.jpg`},{key:`wins`,href:e(`ugurlar`),img:`${W}img/home/card-wins.jpg`}];function Z(e,t){let n=t===q,r=`next-panel-${e.key}`,i=`next-trigger-${e.key}`;return`
       <li class="next__item${n?` is-active`:``}" data-next-item="${t}">
         <button
           type="button"
           class="next__trigger"
-          id="${a}"
+          id="${i}"
           data-next-trigger="${t}"
           aria-expanded="${n}"
-          aria-controls="${i}"
+          aria-controls="${r}"
         >
-          <span class="next__item-title">${r(`home.next.item.${t}.title`)}</span>
+          <span class="next__item-title">${o(`home.next.item.${t}.title`)}</span>
         </button>
-        <div class="next__item-body" id="${i}" role="region" aria-labelledby="${a}">
+        <div class="next__item-body" id="${r}" role="region" aria-labelledby="${i}">
           <div class="next__item-body-inner">
             <div class="next__item-content">
-              <p class="next__item-desc">${r(`home.next.item.${t}.desc`)}</p>
-              <a class="next__cta" href="${e.href}">${r(`home.next.item.${t}.cta`)}</a>
+              <p class="next__item-desc">${o(`home.next.item.${t}.desc`)}</p>
+              <a class="next__cta" href="${e.href}">${o(`home.next.item.${t}.cta`)}</a>
             </div>
           </div>
         </div>
-      </li>`}function Q(e,t){let n=t===q,i=n?``:` loading="lazy"`;return`
+      </li>`}function Q(e,t){let n=t===q,r=n?``:` loading="lazy"`;return`
       <img
         class="next__img${n?` is-active`:``}"
         data-next-img="${t}"
         src="${e.img}"
-        alt="${r(`home.next.item.${t}.imgAlt`)}"
+        alt="${o(`home.next.item.${t}.imgAlt`)}"
         width="${G}"
-        height="${K}"${i}
+        height="${K}"${r}
       />`}var $=`
 <section class="next" aria-labelledby="next-heading">
   <div class="reveal">
-    <h2 id="next-heading" class="next__heading">${r(`home.next.heading`)}</h2>
+    <h2 id="next-heading" class="next__heading">${o(`home.next.heading`)}</h2>
     <div class="next__grid">
       <ol class="next__list">
         ${X.map(Z).join(`

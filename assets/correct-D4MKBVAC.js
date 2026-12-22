@@ -1,0 +1,1 @@
+export{t as clearCorrections,n as exportCorrections,r as loadCorrections,i as mountCorrectionsBar,a as renderSentence,o as saveCorrection,s as sentenceEntry}from"./correct-CGWNRgs4.js";

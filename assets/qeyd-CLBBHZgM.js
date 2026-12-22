@@ -1,1 +1,0 @@
-export{t as agreeLabel,n as cameraEnvironment,r as cameraLabel,i as cameraUser,a as closeLabel,o as codeLabel,s as codePlaceholder,c as consentLi1,l as consentLi2,u as consentP1,d as consentP2,f as consentToggleLabel,p as consentV2,v as default,m as handLabel,h as handLeft,g as handRight,_ as keepVideoLabel,y as submitLabel,b as title}from"./qeyd-DLbFPAFB.js";
