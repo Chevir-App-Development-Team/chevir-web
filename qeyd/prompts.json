@@ -1,5 +1,5 @@
 {
- "note": "tools/build_record_prompts.mjs: çatışmayan işarələr (roadmap D4a), barmaq əlifbası (E44) və set C cümlələri (V1, D4b)",
+ "note": "tools/build_record_prompts.mjs: çatışmayan işarələr (roadmap D4a), barmaq əlifbası (E44), set T (varsa) və set C cümlələri (V1, D4b)",
  "prompts": [
   {
    "id": "n01",
