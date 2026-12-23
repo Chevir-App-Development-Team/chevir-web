@@ -1,0 +1,1 @@
+export{t as SignToSentence}from"./s2s-DQ96iLp3.js";
