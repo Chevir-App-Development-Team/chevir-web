@@ -1,5 +1,5 @@
 const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/hand3d-BCsN7eS1.js","assets/three.module-DMjJa7s4.js","assets/handPoses-C2ZA8Unx.js"])))=>i.map(i=>d[i]);
-import{a as e,c as t,d as n,f as r,i,l as a,m as o,n as s,p as c,u as l}from"./navbar-C2Es63dk.js";import{c as u,d,f,n as p,s as m,u as h}from"./contentSections-k8t0zcU9.js";/* empty css                  */import{a as g,o as _,s as v}from"./handPoses-C2ZA8Unx.js";import{t as y}from"./preload-helper-DdBB-4Xk.js";var b=`
+import{a as e,c as t,d as n,f as r,i,l as a,m as o,n as s,p as c,u as l}from"./navbar-LXnJak3C.js";import{c as u,d,f,n as p,s as m,u as h}from"./contentSections-jGjPS0md.js";/* empty css                  */import{a as g,o as _,s as v}from"./handPoses-C2ZA8Unx.js";import{t as y}from"./preload-helper-DdBB-4Xk.js";var b=`
 <div id="splash" role="status" aria-live="polite">
   <span class="visually-hidden">${o(`home.splash.loading`)}</span>
 </div>

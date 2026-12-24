@@ -1,4 +1,4 @@
-import{i as e,m as t,n,r}from"./navbar-C2Es63dk.js";import{a as i,c as a,d as o,f as s,i as c,l,n as u,o as d,r as f,t as p,u as m}from"./contentSections-k8t0zcU9.js";/* empty css                  */import{i as h,o as g,s as _}from"./handPoses-C2ZA8Unx.js";var v=`
+import{i as e,m as t,n,r}from"./navbar-LXnJak3C.js";import{a as i,c as a,d as o,f as s,i as c,l,n as u,o as d,r as f,t as p,u as m}from"./contentSections-jGjPS0md.js";/* empty css                  */import{i as h,o as g,s as _}from"./handPoses-C2ZA8Unx.js";var v=`
 <section class="about-head" aria-labelledby="about-head-heading">
   <div class="about-head__inner">
     <h1 id="about-head-heading" class="about-head__title">

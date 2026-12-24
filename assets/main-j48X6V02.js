@@ -1,4 +1,4 @@
-import{i as e,m as t,n,r}from"./navbar-C2Es63dk.js";import{f as i,n as a,u as o}from"./contentSections-k8t0zcU9.js";import{s}from"./handPoses-C2ZA8Unx.js";var c=`
+import{i as e,m as t,n,r}from"./navbar-LXnJak3C.js";import{f as i,n as a,u as o}from"./contentSections-jGjPS0md.js";import{s}from"./handPoses-C2ZA8Unx.js";var c=`
 <section class="ugurlar-head page-head" aria-labelledby="ugurlar-head-heading">
   <div class="reveal">
     <h1 id="ugurlar-head-heading" class="ugurlar-head__title">

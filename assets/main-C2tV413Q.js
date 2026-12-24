@@ -1,4 +1,4 @@
-import{i as e,m as t,n,r}from"./navbar-C2Es63dk.js";import{f as i,n as a,u as o}from"./contentSections-k8t0zcU9.js";import{a as s,s as c}from"./handPoses-C2ZA8Unx.js";var l=`/`,u=`<svg class="merheleler-card__link-icon" viewBox="0 0 11 11" aria-hidden="true"><path d="M3 8 8 3M4 3h4v4" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>`,d=[`abidə`,`abituriyent`,`abonent`,`absurd`,`abzas`,`adaptasiya`,`abort`,`addım`],f=`
+import{i as e,m as t,n,r}from"./navbar-LXnJak3C.js";import{f as i,n as a,u as o}from"./contentSections-jGjPS0md.js";import{a as s,s as c}from"./handPoses-C2ZA8Unx.js";var l=`/`,u=`<svg class="merheleler-card__link-icon" viewBox="0 0 11 11" aria-hidden="true"><path d="M3 8 8 3M4 3h4v4" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>`,d=[`abidə`,`abituriyent`,`abonent`,`absurd`,`abzas`,`adaptasiya`,`abort`,`addım`],f=`
 <section class="merheleler-head page-head" aria-labelledby="merheleler-head-heading">
   <div class="reveal">
     <h1 id="merheleler-head-heading" class="merheleler-head__title">
