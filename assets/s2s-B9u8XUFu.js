@@ -1,1 +1,0 @@
-export{t as SignToSentence}from"./s2s-D6arhSpF.js";

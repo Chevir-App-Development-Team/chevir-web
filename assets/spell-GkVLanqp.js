@@ -1,0 +1,1 @@
+export{t as SpellModel}from"./spell-DducZWn4.js";
