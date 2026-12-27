@@ -1,1 +1,0 @@
-export{t as SpellModel}from"./spell-DkBYR5xB.js";
