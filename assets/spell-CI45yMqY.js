@@ -1,0 +1,1 @@
+export{t as SpellModel}from"./spell-DWzAGm0O.js";
