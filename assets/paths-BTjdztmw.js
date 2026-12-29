@@ -1,1 +1,0 @@
-var e=`/tercume/`,t=`${e}assets/`,n=`${e}wasm`,r=`${e}words/`,i=`${e}assets/word_model/`,a=`${e}assets/cont_model/`,o=`${e}assets/letter_model/`,s=`${e}assets/spell_model/`,c=`${e}assets/sign_merge.json`,l=`${e}assets/gloss_text.json`,u=`${e}assets/sign_lm.json`,d=`${e}assets/nonmanual.json`;export{d as a,s as c,i as d,o as i,n as l,a as n,u as o,l as r,c as s,t,r as u};
