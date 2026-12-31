@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3f7fc">
+  <meta name="robots" content="noindex">
+  <title>Chevir Bridge | Sign language translator</title>
+  <link rel="icon" href="/favicon.svg">
+  <script type="module" crossorigin src="/assets/bridge-CYbQxNK6.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/base-BHjAEeh1.js">
+  <link rel="modulepreload" crossorigin href="/assets/client-B9WfTrnt.js">
+  <link rel="modulepreload" crossorigin href="/assets/paths-RlaViVhd.js">
+  <link rel="modulepreload" crossorigin href="/assets/load-Co3m5WvU.js">
+  <link rel="modulepreload" crossorigin href="/assets/words-B2Cop-JI.js">
+  <link rel="modulepreload" crossorigin href="/assets/t2s-VpJd7LxQ.js">
+  <link rel="modulepreload" crossorigin href="/assets/preload-helper-DdBB-4Xk.js">
+  <link rel="modulepreload" crossorigin href="/assets/camera-DLAGQxCn.js">
+  <link rel="stylesheet" crossorigin href="/assets/base-DXJTYSnv.css">
+  <link rel="stylesheet" crossorigin href="/assets/bridge-qyT4GPEv.css">
+</head>
+<body>
+  <header>
+    <div class="wrap top">
+      <a href="/" class="brand" aria-label="Chevir home"><img alt="" src="/logo.svg">Chevir <span>Bridge</span></a>
+      <nav>
+        <button id="help" data-label="help"><i data-icon="help"></i><span data-t="help"></span></button>
+        <button id="history" data-label="history"><i data-icon="history"></i><span data-t="history"></span><b id="count" hidden></b></button>
+        <div class="locale" role="group" aria-label="Language / Dil">
+          <button lang="en" data-lang="en">EN</button><button lang="az" data-lang="az">AZ</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="heading">
+      <h1 data-t="title"></h1>
+      <div class="connection">
+        <button id="mode"><span class="dot"></span><span id="connection"></span><i data-icon="info"></i></button>
+        <button id="account" class="secondary" hidden></button>
+      </div>
+    </div>
+    <div id="context" hidden>
+      <i data-icon="reply"></i>
+      <div><strong data-t="replying"></strong><p id="quoted"></p></div>
+      <button id="dismiss" data-label="close"><i data-icon="x"></i></button>
+    </div>
+    <div class="panels">
+      <button id="swap" data-label="swap"><i data-icon="swap"></i></button>
+      <section class="panel source" aria-labelledby="source-title">
+        <div class="bar"><i id="fromFlag"></i><h2 id="source-title"></h2><span class="abbr" id="fromCode"></span></div>
+        <div class="stage camera" id="camera">
+          <div id="standby">
+            <div class="guide" aria-hidden="true">
+              <svg viewBox="0 0 128 104" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2.6">
+                <path d="M3 27V14Q3 4 13 4H27 M101 4H115Q125 4 125 14V27 M125 77V90Q125 100 115 100H101 M27 100H13Q3 100 3 90V77"/>
+                <g fill="currentColor" fill-opacity=".12"><circle cx="64" cy="36" r="19"/><path d="M26 91C26 53 102 53 102 91" /></g>
+                <path d="M9 60H119" stroke="var(--scan)" stroke-width="1.5" />
+                <circle cx="9" cy="60" r="2.5" fill="var(--scan)" stroke="none"/><circle cx="119" cy="60" r="2.5" fill="var(--scan)" stroke="none"/>
+              </svg>
+            </div>
+            <div class="actions">
+              <button class="primary" id="start"><i data-icon="camera"></i><span data-t="start"></span></button>
+              <button class="glass" id="upload"><i data-icon="upload"></i><span data-t="upload"></span></button>
+            </div>
+            <input id="file" type="file" accept="video/mp4,video/webm,video/quicktime" hidden>
+          </div>
+          <video playsinline muted hidden id="cam" data-label="preview"></video>
+          <div class="badge"><span class="dot"></span><span id="cameraState"></span></div>
+          <button id="sample"><i data-icon="play"></i><span data-t="sample"></span></button>
+          <button class="over" id="discard" data-label="discard" hidden><i data-icon="x"></i></button>
+          <div class="capture" hidden>
+            <button id="record" class="primary"><i data-icon="record"></i><span data-t="record"></span></button>
+            <button id="stop" class="primary"><i data-icon="stop"></i><span data-t="stop"></span></button>
+          </div>
+          <div id="progress" role="status" hidden></div>
+        </div>
+        <div id="cameraOffline" class="hint" data-t="offlineHelp" role="status" hidden></div>
+        <div class="review" hidden>
+          <div id="sampleBar" hidden>
+            <span id="exampleName"></span>
+            <button id="nextExample"><span data-t="next"></span><i data-icon="arrow"></i></button>
+          </div>
+          <label id="consentLine"><input type="checkbox" id="consent"><span data-t="consent"></span></label>
+          <a id="terms" href="https://www.sign-speak.com/legal/customer" target="_blank" rel="noreferrer" data-t="data"></a>
+          <button id="read" class="primary"></button>
+        </div>
+        <div class="composer">
+          <div class="meta">
+            <label id="inputLabel" for="input"></label>
+            <button id="clear" data-label="clear"><i data-icon="x"></i></button>
+          </div>
+          <textarea id="input" maxlength="280" rows="2" spellcheck="true"></textarea>
+          <div id="check" class="hint" role="status" hidden></div>
+          <div id="alternatives" hidden></div>
+          <div class="row">
+            <span id="length"></span>
+            <button id="translate" class="primary"><span data-t="translate"></span><i data-icon="arrow"></i></button>
+          </div>
+        </div>
+      </section>
+      <section class="panel target" aria-labelledby="target-title">
+        <div class="bar"><i id="toFlag"></i><h2 id="target-title"></h2><span class="abbr" id="toCode"></span></div>
+        <div class="stage signing" id="signing">
+          <div id="avatar" role="img" data-label="avatar"></div>
+          <video id="asl" muted playsinline hidden referrerpolicy="no-referrer" data-label="asl"></video>
+          <div class="badge"><span class="dot"></span><span id="signer"></span></div>
+          <button id="expand" class="over" data-label="expand"><i data-icon="expand"></i></button>
+          <div id="backdrop"><i data-icon="hands"></i><span id="standbyText"></span></div>
+          <div class="caption" hidden></div>
+          <div class="line"><div id="played"></div></div>
+        </div>
+        <div class="composer">
+          <div class="meta">
+            <label id="outputLabel" for="output"></label>
+            <div class="utilities">
+              <button id="reply"><i data-icon="reply"></i><span data-t="reply"></span></button>
+              <button id="copy" data-label="copy"><i data-icon="copy"></i></button>
+            </div>
+          </div>
+          <textarea id="output" maxlength="280" rows="2"></textarea>
+          <button id="reading" lang="az" hidden></button>
+          <div class="hint" id="numbers" role="status" hidden></div>
+          <div class="row">
+            <label class="speed"><i data-icon="speed"></i><select data-label="speed" id="speed">
+              <option value=".5">0.5×</option><option value=".75">0.75×</option>
+              <option value="1" selected>1×</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option>
+            </select><i data-icon="down"></i></label>
+            <button id="play" class="secondary"></button>
+          </div>
+        </div>
+      </section>
+    </div>
+    <div class="feedback" role="status" hidden></div>
+    <section class="quick">
+      <div class="heading">
+        <h2 data-t="quick"></h2>
+        <button id="browse"><span data-t="all"></span><i data-icon="arrow"></i></button>
+      </div>
+      <div id="suggestions"></div>
+    </section>
+    <footer><i data-icon="shield"></i><span id="privacy"></span></footer>
+  </main>
+  <dialog id="viewer" data-label="expand"></dialog>
+  <dialog id="login" aria-labelledby="loginTitle">
+    <div class="heading">
+      <h2 id="loginTitle" data-t="signIn"></h2>
+      <button type="button" id="loginClose" data-label="close"><i data-icon="x"></i></button>
+    </div>
+    <form id="loginForm" method="dialog">
+      <p id="loginNote" role="status"></p>
+      <label id="inviteLine" hidden><span data-t="inviteCode"></span>
+        <input id="inviteCode" type="password" maxlength="64" autocomplete="off" autocapitalize="none" spellcheck="false" required disabled>
+      </label>
+      <label id="emailLine"><span data-t="email"></span>
+        <input id="email" type="email" maxlength="160" autocomplete="email" required>
+      </label>
+      <label id="codeLine" hidden><span data-t="emailCode"></span>
+        <input id="emailCode" type="text" inputmode="numeric" maxlength="6" pattern="[0-9]{6}" autocomplete="one-time-code" required disabled>
+      </label>
+      <div id="loginError" class="hint" role="alert" hidden></div>
+      <button class="primary" id="loginSubmit" type="submit"></button>
+      <button type="button" id="changeEmail" data-t="changeEmail" hidden></button>
+    </form>
+  </dialog>
+  <dialog id="dialog" aria-labelledby="dialogTitle">
+    <div class="heading"><h2 id="dialogTitle"></h2><button id="close" data-label="close"><i data-icon="x"></i></button></div>
+    <div id="content"></div>
+  </dialog>
+</body>
+</html>

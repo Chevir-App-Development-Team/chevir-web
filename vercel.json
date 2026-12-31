@@ -5,6 +5,11 @@
   "outputDirectory": ".",
   "redirects": [
     {
+      "source": "/bridge",
+      "destination": "/bridge/",
+      "permanent": true
+    },
+    {
       "source": "/tercume",
       "destination": "/tercume/",
       "permanent": true
