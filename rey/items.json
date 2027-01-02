@@ -1,6 +1,6 @@
 {
- "release": "2026-11-09 cc1612c",
- "note": "tools/build_review_items.mjs; mətn → işarə doğma qaydalarla (E22), işarə → mətn gloss2text (E23)",
+ "release": "2027-01-02 84c33b0",
+ "note": "tools/build_review_items.mjs; mətn → işarə doğma qaydalarla (E22), işarə → mətn: adamı və cümləni görməmiş model (E80), gloss2text sözün formasının modeli ilə (E33)",
  "items": [
   {
    "id": "t01",
@@ -338,7 +338,7 @@
     "BAKI",
     "YAŞAMAQ"
    ],
-   "text": "Mən Bakı yaşayıram",
+   "text": "Mən Bakıda yaşayıram",
    "reference": "Mən Bakıda yaşayıram"
   },
   {
@@ -360,11 +360,11 @@
     }
    ],
    "recognized": [
-    "BU",
+    "SİZ",
     "MƏN",
     "ATA"
    ],
-   "text": "Bu mən ata",
+   "text": "Siz mənim atamsınız",
    "reference": "Bu mənim atamdır"
   },
   {
@@ -402,9 +402,10 @@
     "İNDİ",
     "BURA",
     "MÜƏLLİM",
+    "A",
     "A"
    ],
-   "text": "Mən indi bura müəllim a",
+   "text": "Mən indi burda müəllim aa",
    "reference": "Mən indi ADA universitetindəyəm"
   },
   {
@@ -432,10 +433,9 @@
    "recognized": [
     "MƏN",
     "HARA",
-    "GÖZLƏMƏK",
     "BİLMƏK"
    ],
-   "text": "Mən harda gözləyə bilərəm",
+   "text": "Mən hara bilərəm",
    "reference": "Mən harda gözləyə bilərəm?"
   },
   {
@@ -458,10 +458,9 @@
    ],
    "recognized": [
     "SABAH",
-    "GƏLƏ",
     "BİLMƏK"
    ],
-   "text": "Sabahınız gələ bilər",
+   "text": "Sabah bilərəm",
    "reference": "Sabah gələ bilərəmmi?"
   },
   {
@@ -488,11 +487,11 @@
    ],
    "recognized": [
     "MƏN",
-    "XƏBƏR",
-    "BAXMAQ",
+    "KÖMƏK/YARDİM",
+    "GÖRMƏK",
     "İSTƏMƏK"
    ],
-   "text": "Mən xəbər baxmaq istəyirəm",
+   "text": "Mən kömək görmək istəyirəm",
    "reference": "Mən xəbərlərə baxmaq istəyirəm"
   },
   {
@@ -520,10 +519,10 @@
    "recognized": [
     "MƏN",
     "DÜNƏN",
-    "DOST",
-    "GÖRÜŞMƏK"
+    "GÖRÜŞMƏK",
+    "OLMAQ"
    ],
-   "text": "Mən dünən dost görüşürəm",
+   "text": "Mən dünən görüşdüm",
    "reference": "Mən dünən dostlarımla görüşmüşdüm"
   },
   {
@@ -554,11 +553,10 @@
    ],
    "recognized": [
     "MƏN",
-    "15",
-    "MANAT",
+    "2015",
     "ALMAQ"
    ],
-   "text": "Mən 15 manat almışam",
+   "text": "Mən 2015-ci almışam",
    "reference": "Mən bunu 15 manata almışam"
   },
   {
@@ -585,11 +583,11 @@
    ],
    "recognized": [
     "EŞİTMƏ",
-    "APARAT",
-    "NASAZ",
+    "EŞİTMƏ APARATI",
+    "PROBLEM",
     "VAR"
    ],
-   "text": "Eşitmə nasaz var",
+   "text": "Eşitmə eşitmə aparatı problemi var",
    "reference": "Eşitmə aparatımın nasazlığı var"
   },
   {
@@ -630,7 +628,7 @@
     "ALMAQ",
     "İSTƏMƏK"
    ],
-   "text": "Mən yeni bank kartını almaq istəyirəm",
+   "text": "Mən yeni bank kart almaq istəyirəm",
    "reference": "Mən yeni bank kartı götürmək istəyirəm"
   },
   {
@@ -662,11 +660,10 @@
    "recognized": [
     "MƏN",
     "TELEFON",
-    "TƏMİR",
     "SİFARİŞ",
     "İSTƏMƏK"
    ],
-   "text": "Mənim telefonum təmiri sifariş istəyir",
+   "text": "Mən telefonumu sifariş istəyirəm",
    "reference": "Mən telefonu təmir etdirmək istəyirəm"
   },
   {
@@ -721,18 +718,19 @@
    ],
    "recognized": [
     "MƏN",
-    "İSTƏMƏK",
     "ÜNVANLİ",
     "DÖVLƏT",
     "SOSİAL",
     "KÖMƏK/YARDİM",
-    "Ü",
+    "ŞƏNBƏ",
+    "U",
     "D",
     "S",
     "Y",
-    "ALMAQ"
+    "ALMAQ",
+    "AYAQ"
    ],
-   "text": "Mən istəyirəm ünvanlı dövlət sosial kömək üdsy almışam",
+   "text": "Mən ünvanlı dövlət sosial kömək şənbə UDSY almışam ayaq",
    "reference": "Mən istəyirəm ki, ünvanlı dövlət sosial yardımı (ÜDSY) alım"
   },
   {
@@ -771,14 +769,12 @@
    ],
    "recognized": [
     "MƏN",
-    "POLİKLİNİKA",
+    "TİBB BACISI",
     "T",
     "S",
-    "E",
-    "K",
-    "GETMƏK"
+    "E"
    ],
-   "text": "Mən poliklinika tsek gedirəm",
+   "text": "Mənim tibb bacım TSE",
    "reference": "Mən poliklinikaya (TSEK-ə) getmişəm"
   },
   {
@@ -832,11 +828,11 @@
    "recognized": [
     "MƏN",
     "SƏHƏR",
-    "TEZ",
-    "DURMAQ",
+    "QOHUM",
+    "QEYDİYYAT",
     "SEVMİRƏM"
    ],
-   "text": "Mən səhərlər tez durmaq sevmirəm",
+   "text": "Mən səhər qohumlarım qeydiyyatı sevmirəm",
    "reference": "Mən səhərlər tez durmağı sevmirəm"
   },
   {
@@ -870,14 +866,12 @@
     }
    ],
    "recognized": [
-    "IKI",
-    "GUN",
-    "HƏLƏ",
-    "GÜCLÜ",
+    "2",
+    "GÜNÜ",
     "KÜLƏK",
     "OLACAQ"
    ],
-   "text": "İki hələ güclü olacaq",
+   "text": "2 günü külək olacaq",
    "reference": "İki gün sonra güclü külək olacaq"
   },
   {
@@ -906,9 +900,10 @@
     "MƏN",
     "BU GÜN",
     "HAVA",
-    "UYĞUN"
+    "UYĞUN",
+    "OLMAMAQ"
    ],
-   "text": "Mən bu gün hava uyğun",
+   "text": "Mən bu gün havaya uyğun olmamışam",
    "reference": "Mən bu gün havaya uyğun geyinməmişəm"
   },
   {
@@ -950,11 +945,12 @@
     "BU",
     "İŞLƏMƏK",
     "HAQQINDA",
-    "ƏTRAFLİ",
+    "NƏTİCƏSİ",
     "İNFORMASİYA",
-    "VERİN"
+    "İNFORMASİYA",
+    "VERMƏK"
    ],
-   "text": "Mən bu iş haqqında ətrafli verin",
+   "text": "Mən bu iş haqqında nəticəsi verirəm",
    "reference": "Mənə bu iş haqqında ətraflı məlumat verin"
   },
   {
@@ -978,10 +974,11 @@
    "recognized": [
     "MƏN",
     "O",
-    "YAZDİQLARI",
-    "RAZI"
+    "YAZA",
+    "RAZI",
+    "DEYİL"
    ],
-   "text": "Mən o yazdiqları razıyam",
+   "text": "Mən o yaza razı deyil",
    "reference": "Mən onun yazdıqları ilə razı deyiləm"
   },
   {
@@ -1019,15 +1016,14 @@
     }
    ],
    "recognized": [
-    "XAHİŞ",
     "ETMƏK",
     "MƏN",
     "BU",
-    "MƏTN",
+    "ƏSƏR",
     "TƏRCÜMƏ",
     "ETMƏK"
    ],
-   "text": "Xahiş etmək mən bu mətn tərcümə etmişəm",
+   "text": "Etdim mən bu əsərin tərcümə etdim",
    "reference": "Xahiş edirəm, mənə bu şeiri tərcümə edin"
   }
  ]
